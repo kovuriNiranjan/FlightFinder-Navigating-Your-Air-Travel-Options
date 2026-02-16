@@ -1,0 +1,57 @@
+FlightFinder Demo Walkthrough Script
+Scene 1: Initial Launch & User Search
+View: The app opens to a clean, modern homepage. A large "Find your perfect flight" search box is prominent.
+Action:
+From: Type "Delhi". You see an autocomplete dropdown. Select "Delhi".
+To: Type "Mumbai". Select "Mumbai" from the dropdown.
+Date: Select April 10th, 2024.
+Class: Select "Economy".
+Click: "Search".
+Result: A loading spinner appears briefly, followed by a list of flight results (IndiGo, Air India, Vistara).
+Scene 2: Filtering Results
+View: You see about 3-4 flights listed.
+Action:
+On the left sidebar, under "Departure Time", check "Morning".
+Result: The list updates instantly to show only morning flights (e.g., the 7:00 AM IndiGo flight).
+Action: Change the "Sort" dropdown (top right) to "Price: Low to High".
+Result: The cheapest flights move to the top.
+Scene 3: Selecting a Flight & Login Prompt
+Action: Click the "Select" button on the first flight card.
+Result: An alert pops up: "Please login to book a flight." The app redirects you to the Login page.
+Scene 4: User Authentication (Signup & Login)
+View: The Login screen appears.
+Action: Click the "Sign Up" link at the bottom.
+View: The Signup form appears.
+Action:
+Enter Name: "Jane Traveler".
+Enter Email: "jane@example.com".
+Click "Create Account".
+Result: You are automatically logged in and redirected back to the Home/Search page. You can see "Jane Traveler" in the top navigation bar.
+Scene 5: Booking - Seat Selection
+Action: Perform the search again (Delhi -> Mumbai) and click "Select" on a flight.
+View: You are taken to the Booking Process page. Step 1 is "Select Seat". You see an interactive airplane seat map.
+Action:
+Hover over a seat (e.g., 2A). It turns blue.
+Click seat 1F (First row).
+Note the "Extra Legroom" indicator and price increase.
+Click seat 12A (Standard). The price updates to the base fare.
+Action: Click "Continue to Payment".
+Scene 6: Booking - Payment
+View: Step 2 "Payment" section opens.
+Action:
+Enter Mobile Number: "9876543210".
+Payment Method: Click the "Google Pay" button.
+Result: The credit card fields disappear, replaced by a "Proceed with Google Pay" placeholder.
+Action: Click the "Apple Pay" button.
+Result: It switches to the Apple Pay placeholder.
+Action: Switch back to "Card". The card fields reappear.
+Action: Click "Pay ₹5,200".
+Scene 7: Confirmation
+View: A success screen appears with a green banner: "Booking Confirmed!".
+Details: You see the E-Ticket with the Passenger Name (Jane Traveler), Flight Number, Seat (12A), and a specialized Booking Reference ID (e.g., BK-171...).
+Action: Click "Download / Print E-Ticket". (This triggers the browser's print dialog).
+Scene 8: Admin Dashboard (Optional)
+Action: Log out (click the Log Out icon in the top right).
+Action: Login again with email: admin@flightfinder.com.
+View: An "Admin Dashboard" button appears in the nav bar. Click it.
+Result: You see a dashboard showing "Total Bookings", "Total Revenue", and a table listing the booking you just made for "Jane Traveler".
